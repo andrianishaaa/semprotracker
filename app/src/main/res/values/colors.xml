@@ -1,0 +1,22 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- iOS-like light theme -->
+    <color name="primary_blue">#007AFF</color>
+    <color name="primary_blue_dark">#0066CC</color>
+    <color name="primary_blue_light">#EAF4FF</color>
+    <color name="accent_blue">#007AFF</color>
+    <color name="stroke_blue">#D6E8FF</color>
+    <color name="page_background">#F2F2F7</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="search_background">#E5E5EA</color>
+    <color name="separator_gray">#D1D1D6</color>
+    <color name="text_primary">#1C1C1E</color>
+    <color name="text_secondary">#3A3A3C</color>
+    <color name="text_muted">#8E8E93</color>
+
+    <!-- Alias lama agar kode/layout tetap aman -->
+    <color name="primary_green">@color/primary_blue</color>
+    <color name="light_green">@color/stroke_blue</color>
+</resources>
